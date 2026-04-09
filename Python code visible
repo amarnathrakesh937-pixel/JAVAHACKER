@@ -1,0 +1,19 @@
+---
+
+## 🔹 How to Upload to GitHub
+1. Go to GitHub and create a new repository  
+2. Open terminal in your project folder  
+3. Run:
+```bash
+git init
+git add .
+git commit -m "Initial commit"
+git branch -M main
+git remote add origin https://github.com/your-username/repo-name.git
+git push -u origin mainprint("Hello, world!")a = float(input("Enter first number: "))
+b = float(input("Enter second number: "))
+
+print("Addition:", a + b)
+print("Subtraction:", a - b)
+print("Multiplication:", a * b)
+print("Division:", a / b)
